@@ -24,7 +24,7 @@ This project was collaboratively designed and developed by:
 
 | Name | Role | GitHub Profile |
 | :--- | :--- | :--- |
-| **Sanjana Gowda** | Web Developer & UI/UX Designer | [@Sanjanagowda-11](https://github.com) |
+| **Sanjana S** | Web Developer & UI/UX Designer | [@Sanjanagowda-11](https://github.com) |
 | **Sumanth Gowda R** | Web Developer & UI/UX Designer | [@Sumanthgowdar](https://github.com) |
 | **Manoj M** | Web Developer & UI/UX Designer | [@manojmanjunath](https://github.com) |
 | **Sharath M** | Web Developer & UI/UX Designer | [@Sharathm27-sp](https://github.com) |
